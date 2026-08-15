@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>教材小四门视频自动化 X 封面</title>
+    <style>
+      :root {
+        --ink: #26313a;
+        --muted: #5d6872;
+        --paper: #f2e3c5;
+        --paper-2: #fff8ea;
+        --history: #9b6841;
+        --biology: #4f8061;
+        --morality: #55749c;
+        --geography: #4a7c86;
+        --line: #29323a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #e6d5b6;
+        color: var(--ink);
+        font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      }
+
+      .page {
+        position: relative;
+        width: 1500px;
+        height: 600px;
+        overflow: hidden;
+        padding: 52px 68px;
+        background:
+          linear-gradient(90deg, rgba(255, 252, 242, 0.88), rgba(255, 252, 242, 0.28)),
+          repeating-linear-gradient(0deg, rgba(41, 50, 58, 0.045) 0 1px, transparent 1px 24px),
+          var(--paper);
+      }
+
+      .page::before {
+        content: "";
+        position: absolute;
+        inset: 24px;
+        border: 3px solid rgba(41, 50, 58, 0.16);
+        border-radius: 26px;
+      }
+
+      .main {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: 1fr 560px;
+        gap: 54px;
+        height: 100%;
+      }
+
+      .badge {
+        display: inline-flex;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: rgba(255, 248, 234, 0.86);
+        border: 2px solid rgba(41, 50, 58, 0.18);
+        color: var(--geography);
+        font-size: 24px;
+        font-weight: 900;
+      }
+
+      h1 {
+        margin: 32px 0 0;
+        max-width: 780px;
+        font-size: 78px;
+        line-height: 1.08;
+        letter-spacing: 0;
+      }
+
+      .subtitle {
+        margin: 26px 0 0;
+        max-width: 820px;
+        font-size: 31px;
+        line-height: 1.45;
+        color: var(--muted);
+        font-weight: 700;
+      }
+
+      .chips {
+        display: flex;
+        gap: 14px;
+        margin-top: 34px;
+      }
+
+      .chip {
+        padding: 13px 18px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.72);
+        border: 2px solid rgba(41, 50, 58, 0.15);
+        font-size: 24px;
+        font-weight: 900;
+      }
+
+      .board {
+        align-self: center;
+        height: 430px;
+        border: 5px solid var(--line);
+        border-radius: 24px;
+        background: var(--paper-2);
+        box-shadow: 12px 14px 0 rgba(41, 50, 58, 0.13);
+        padding: 32px;
+      }
+
+      .board-title {
+        font-size: 34px;
+        font-weight: 900;
+        color: var(--history);
+        margin-bottom: 24px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .card {
+        min-height: 128px;
+        padding: 20px;
+        border-radius: 16px;
+        background: #fffdf5;
+        border: 3px solid rgba(41, 50, 58, 0.18);
+      }
+
+      .card b {
+        display: block;
+        font-size: 28px;
+        margin-bottom: 8px;
+      }
+
+      .card span {
+        color: var(--muted);
+        font-size: 20px;
+        font-weight: 800;
+      }
+
+      .history b {
+        color: var(--history);
+      }
+
+      .biology b {
+        color: var(--biology);
+      }
+
+      .morality b {
+        color: var(--morality);
+      }
+
+      .geography b {
+        color: var(--geography);
+      }
+
+      .note {
+        position: absolute;
+        right: 86px;
+        bottom: 48px;
+        z-index: 2;
+        color: var(--geography);
+        font-size: 24px;
+        font-weight: 900;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page" data-document-role="page">
+      <section class="main">
+        <div>
+          <div class="badge">Codex Skill / 小升初衔接</div>
+          <h1>教材小四门视频自动化</h1>
+          <p class="subtitle">历史 · 生物学 · 道法 · 地理：每天一课，自动完成选课、核验、配音、渲染、QA 和发布文案。</p>
+          <div class="chips">
+            <div class="chip">按教材</div>
+            <div class="chip">按课序</div>
+            <div class="chip">可验证</div>
+          </div>
+        </div>
+        <aside class="board" aria-label="小四门视频自动化流程">
+          <div class="board-title">四门一起走，单点讲清楚</div>
+          <div class="grid">
+            <div class="card history"><b>中国历史</b><span>时间线与因果</span></div>
+            <div class="card biology"><b>生物学</b><span>结构与功能</span></div>
+            <div class="card morality"><b>道德与法治</b><span>情境与边界</span></div>
+            <div class="card geography"><b>地理</b><span>空间与尺度</span></div>
+          </div>
+        </aside>
+      </section>
+      <div class="note">5:2 X Cover · 1500x600</div>
+    </main>
+  </body>
+</html>
+

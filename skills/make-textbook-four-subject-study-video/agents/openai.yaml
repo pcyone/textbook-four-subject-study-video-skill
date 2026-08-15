@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材小四门完整学习视频"
+  short_description: "复用历史、生物、道法、地理内容驱动模板并完成教材核验与发布质检"
+  default_prompt: "使用 $make-textbook-four-subject-study-video 按已锁定模板生成教材小四门下一课时的四条发布版 MP4。"
