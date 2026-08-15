@@ -27,7 +27,7 @@
 
 ```text
 请用 $skill-installer 从 GitHub 安装这个 Skill：
-https://github.com/<owner>/textbook-four-subject-study-video-skill
+https://github.com/pcyone/textbook-four-subject-study-video-skill
 
 安装后使用 $make-textbook-four-subject-study-video 生成教材小四门下一课视频。
 ```
@@ -35,7 +35,7 @@ https://github.com/<owner>/textbook-four-subject-study-video-skill
 也可以手动复制：
 
 ```bash
-git clone https://github.com/<owner>/textbook-four-subject-study-video-skill.git
+git clone https://github.com/pcyone/textbook-four-subject-study-video-skill.git
 mkdir -p ~/.codex/skills
 cp -R textbook-four-subject-study-video-skill/skills/make-textbook-four-subject-study-video ~/.codex/skills/
 ```
@@ -79,4 +79,3 @@ DAY005 示例文件在 `examples/day005/`：
 - 本仓库示例 MP4 每条约 6-7 MB，小于 GitHub 单文件 100 MB 限制。
 - 教材、出版社资料和第三方电子教材页面可能有版权与使用限制。公开视频中请只使用你自己生成的讲解画面，并保留必要来源说明。
 - 如果希望别人自由复用，请在发布前补充开源许可证；如果不希望商业使用，请选择更合适的许可证。
-

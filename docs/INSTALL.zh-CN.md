@@ -8,7 +8,7 @@
 
 ```text
 请使用 $skill-installer 从 GitHub 安装这个 Skill：
-https://github.com/<owner>/textbook-four-subject-study-video-skill
+https://github.com/pcyone/textbook-four-subject-study-video-skill
 
 安装后用 $make-textbook-four-subject-study-video 生成教材小四门下一课视频。
 ```
@@ -28,7 +28,7 @@ https://github.com/<owner>/textbook-four-subject-study-video-skill
 ## 方式二：手动安装
 
 ```bash
-git clone https://github.com/<owner>/textbook-four-subject-study-video-skill.git
+git clone https://github.com/pcyone/textbook-four-subject-study-video-skill.git
 mkdir -p ~/.codex/skills
 cp -R textbook-four-subject-study-video-skill/skills/make-textbook-four-subject-study-video ~/.codex/skills/
 ```
@@ -40,7 +40,7 @@ cp -R textbook-four-subject-study-video-skill/skills/make-textbook-four-subject-
 适合想修改 Skill 并立即试用的人。
 
 ```bash
-git clone https://github.com/<owner>/textbook-four-subject-study-video-skill.git
+git clone https://github.com/pcyone/textbook-four-subject-study-video-skill.git
 mkdir -p ~/.codex/skills
 ln -s "$(pwd)/textbook-four-subject-study-video-skill/skills/make-textbook-four-subject-study-video" ~/.codex/skills/make-textbook-four-subject-study-video
 ```
@@ -115,7 +115,7 @@ gh repo create textbook-four-subject-study-video-skill --public --source=. --rem
 
 ```bash
 cd /Users/ryanpeng/Documents/短视频相关/textbook-four-subject-study-video-skill
-git remote add origin git@github.com:<owner>/textbook-four-subject-study-video-skill.git
+git remote add origin git@github.com:pcyone/textbook-four-subject-study-video-skill.git
 git push -u origin main
 ```
 
@@ -129,4 +129,3 @@ git commit -m "Track videos with Git LFS"
 ```
 
 当前四条示例 MP4 每条约 6-7 MB，可以直接提交。
-
